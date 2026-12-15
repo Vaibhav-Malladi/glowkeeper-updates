@@ -1,8 +1,8 @@
 {
-  "build": 5,
-  "version": "1.6.5",
-  "url": "glowkeeper-5.zip",
+  "build": 6,
+  "version": "1.6.6",
+  "url": "glowkeeper-6.zip",
   "minNative": 8,
-  "notes": "Boss arenas, and the dark punishes standing still",
-  "checksum": "21cb4734c01232489fe5cee9b22026757fdbdf5c3e74d7adad1a3a7a6de9f624"
+  "notes": "Night bar, speed button, fairer food, daily free rerolls, nicer reminders",
+  "checksum": "c6c93fb65c4702c2f88ac85dfb90f462b7c5e9b5e1d0f6c6b2a69f67cc31f894"
 }
