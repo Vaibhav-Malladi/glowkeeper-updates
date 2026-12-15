@@ -1,7 +1,8 @@
 {
-  "build": 3,
-  "version": "1.6.3",
-  "url": "glowkeeper-3.zip",
-  "minNative": 7,
-  "notes": "Finale boss, merchant, secret keepers, curses, season pass, 7 languages"
+  "build": 4,
+  "version": "1.6.4",
+  "url": "glowkeeper-4.zip",
+  "minNative": 8,
+  "notes": "Live updates are working",
+  "checksum": "a015acc388d738db9eeec609396f5d5c25d7f678249969f5a55da175b7e3a5ec"
 }
