@@ -1,7 +1,7 @@
 {
-  "build": 2,
-  "version": "1.6.2",
-  "url": "glowkeeper-2.zip",
+  "build": 3,
+  "version": "1.6.3",
+  "url": "glowkeeper-3.zip",
   "minNative": 7,
-  "notes": "First test update"
+  "notes": "Finale boss, merchant, secret keepers, curses, season pass, 7 languages"
 }
