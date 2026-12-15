@@ -1,8 +1,8 @@
 {
-  "build": 4,
-  "version": "1.6.4",
-  "url": "glowkeeper-4.zip",
+  "build": 5,
+  "version": "1.6.5",
+  "url": "glowkeeper-5.zip",
   "minNative": 8,
-  "notes": "Live updates are working",
-  "checksum": "a015acc388d738db9eeec609396f5d5c25d7f678249969f5a55da175b7e3a5ec"
+  "notes": "Boss arenas, and the dark punishes standing still",
+  "checksum": "21cb4734c01232489fe5cee9b22026757fdbdf5c3e74d7adad1a3a7a6de9f624"
 }
