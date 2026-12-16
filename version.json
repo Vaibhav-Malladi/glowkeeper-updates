@@ -1,8 +1,8 @@
 {
-  "build": 7,
-  "version": "1.6.7",
-  "url": "glowkeeper-7.zip",
+  "build": 8,
+  "version": "1.6.8",
+  "url": "glowkeeper-8.zip",
   "minNative": 8,
-  "notes": "Difficulty, glass UI, Quick Night, save and resume, encounters, boss variants, run stats",
-  "checksum": "c32b9327b2a657718da314f5dcc9c353f925078838ec6c624f995509011ebde1"
+  "notes": "Pressure system, champion packs, food on a timer, screens fit every phone, clearer Full/Quick night",
+  "checksum": "1be01df4e0882a1c14ed2fadb7d4a18d68f20b14af9107438149c44adf1af15a"
 }
