@@ -1,8 +1,8 @@
 {
-  "build": 14,
-  "version": "1.6.14",
-  "url": "glowkeeper-14.zip",
+  "build": 15,
+  "version": "1.6.15",
+  "url": "glowkeeper-15.zip",
   "minNative": 8,
-  "notes": "Cinematic opening; first launch asks difficulty after how to play",
-  "checksum": "c43d4c72dc7b433ee7c9f0597d86670cb450edcc72c17a8ba3d54eb76f5896fd"
+  "notes": "Clear GLOWKEEPER title; opening scene only on a real launch",
+  "checksum": "d5d89445f91e50888cbd56f806102ddcd85454dab257911881e6e29b8adc9137"
 }
