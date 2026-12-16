@@ -1,8 +1,8 @@
 {
-  "build": 11,
-  "version": "1.6.11",
-  "url": "glowkeeper-11.zip",
+  "build": 14,
+  "version": "1.6.14",
+  "url": "glowkeeper-14.zip",
   "minNative": 8,
-  "notes": "Keeper and land art centred again; no stray pointers on the title screen",
-  "checksum": "bbae9e70df7bbc3e7c8ed66356067779015ed0ca0f308b7fdcc445a18f5673ea"
+  "notes": "Cinematic opening; first launch asks difficulty after how to play",
+  "checksum": "c43d4c72dc7b433ee7c9f0597d86670cb450edcc72c17a8ba3d54eb76f5896fd"
 }
