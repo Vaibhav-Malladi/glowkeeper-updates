@@ -1,8 +1,8 @@
 {
-  "build": 6,
-  "version": "1.6.6",
-  "url": "glowkeeper-6.zip",
+  "build": 7,
+  "version": "1.6.7",
+  "url": "glowkeeper-7.zip",
   "minNative": 8,
-  "notes": "Night bar, speed button, fairer food, daily free rerolls, nicer reminders",
-  "checksum": "c6c93fb65c4702c2f88ac85dfb90f462b7c5e9b5e1d0f6c6b2a69f67cc31f894"
+  "notes": "Difficulty, glass UI, Quick Night, save and resume, encounters, boss variants, run stats",
+  "checksum": "c32b9327b2a657718da314f5dcc9c353f925078838ec6c624f995509011ebde1"
 }
