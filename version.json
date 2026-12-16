@@ -1,8 +1,8 @@
 {
-  "build": 10,
-  "version": "1.6.10",
-  "url": "glowkeeper-10.zip",
+  "build": 11,
+  "version": "1.6.11",
+  "url": "glowkeeper-11.zip",
   "minNative": 8,
-  "notes": "No jumps when browsing keepers and lands",
-  "checksum": "6a2913565586c38784749e65dd923478173ffcf1b011cc1d21830012251f3aa7"
+  "notes": "Keeper and land art centred again; no stray pointers on the title screen",
+  "checksum": "bbae9e70df7bbc3e7c8ed66356067779015ed0ca0f308b7fdcc445a18f5673ea"
 }
