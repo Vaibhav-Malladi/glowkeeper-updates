@@ -1,8 +1,8 @@
 {
-  "build": 15,
-  "version": "1.6.15",
-  "url": "glowkeeper-15.zip",
+  "build": 16,
+  "version": "1.6.16",
+  "url": "glowkeeper-16.zip",
   "minNative": 8,
-  "notes": "Clear GLOWKEEPER title; opening scene only on a real launch",
-  "checksum": "d5d89445f91e50888cbd56f806102ddcd85454dab257911881e6e29b8adc9137"
+  "notes": "All difficulties 10% easier",
+  "checksum": "fea2cba97bb1b5d95e321e9bb8c2254bc15b575608e7494dfb216a4776401c28"
 }
