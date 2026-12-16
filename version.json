@@ -1,8 +1,8 @@
 {
-  "build": 8,
-  "version": "1.6.8",
-  "url": "glowkeeper-8.zip",
+  "build": 9,
+  "version": "1.6.9",
+  "url": "glowkeeper-9.zip",
   "minNative": 8,
-  "notes": "Pressure system, champion packs, food on a timer, screens fit every phone, clearer Full/Quick night",
-  "checksum": "1be01df4e0882a1c14ed2fadb7d4a18d68f20b14af9107438149c44adf1af15a"
+  "notes": "Full/Quick night is now one switch",
+  "checksum": "e97140b84436792239851c2ba2bac2c4cfd8da05ed1e61b4b0efa523478f87d5"
 }
