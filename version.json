@@ -1,8 +1,8 @@
 {
-  "build": 9,
-  "version": "1.6.9",
-  "url": "glowkeeper-9.zip",
+  "build": 10,
+  "version": "1.6.10",
+  "url": "glowkeeper-10.zip",
   "minNative": 8,
-  "notes": "Full/Quick night is now one switch",
-  "checksum": "e97140b84436792239851c2ba2bac2c4cfd8da05ed1e61b4b0efa523478f87d5"
+  "notes": "No jumps when browsing keepers and lands",
+  "checksum": "6a2913565586c38784749e65dd923478173ffcf1b011cc1d21830012251f3aa7"
 }
