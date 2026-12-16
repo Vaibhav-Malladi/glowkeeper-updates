@@ -1,0 +1,58 @@
+# Keeps the iPhone/web version (play/) in step with every live update.
+# Each push: take the zip named in version.json, unpack it into play/, add the
+# home-screen tags, and publish the whole site to GitHub Pages.
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build play/ from the latest live update
+        run: |
+          mkdir -p _site
+          tar --exclude=./.git --exclude=./.github --exclude=./_site -cf - . | tar -xf - -C _site
+          ZIP=$(python3 -c "import json; print(json.load(open('version.json'))['url'])")
+          mkdir -p _site/play
+          unzip -o -q "$ZIP" -d _site/play
+          python3 - <<'PY'
+          p = '_site/play/index.html'
+          s = open(p, encoding='utf-8').read()
+          tags = '''<link rel="manifest" href="manifest.webmanifest">
+          <link rel="apple-touch-icon" href="icon-180.png">
+          <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+          <meta name="apple-mobile-web-app-capable" content="yes">
+          <meta name="mobile-web-app-capable" content="yes">
+          <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+          <meta name="apple-mobile-web-app-title" content="Glowkeeper">
+          <meta name="theme-color" content="#0a1430">'''
+          if 'rel="manifest"' not in s:
+              s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + tags, 1)
+          open(p, 'w', encoding='utf-8').write(s)
+          print('play/ built from', open('version.json').read())
+          PY
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
