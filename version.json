@@ -1,8 +1,8 @@
 {
-  "build": 16,
-  "version": "1.6.16",
-  "url": "glowkeeper-16.zip",
+  "build": 17,
+  "version": "1.6.17",
+  "url": "glowkeeper-17.zip",
   "minNative": 8,
-  "notes": "All difficulties 10% easier",
-  "checksum": "fea2cba97bb1b5d95e321e9bb8c2254bc15b575608e7494dfb216a4776401c28"
+  "notes": "Cinder Wastes, Rimefall and Blood Keep rebuilt with new monsters and bosses; XP gems in five tiers",
+  "checksum": "a0718f7f7076fa8673fb42d9d3c5244db383a2dca42debec8bebb89f9322eaf1"
 }
