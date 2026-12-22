@@ -1,8 +1,8 @@
 {
-  "build": 18,
-  "version": "1.6.18",
-  "url": "glowkeeper-18.zip",
+  "build": 19,
+  "version": "1.6.19",
+  "url": "glowkeeper-19.zip",
   "minNative": 8,
-  "notes": "Slower early levels, fairer lands and bosses, trials, new music, fewer rare chests",
-  "checksum": "ac162fe29f98bb748c36c60dadbc2622a97301bdb6f5a713335c798d5b315166"
+  "notes": "Boss names on the health bar fixed for the new lands",
+  "checksum": "892cadd43a1004c72c0d0be0004ed91db883b059dde77fdcdadc8adf628499d2"
 }
