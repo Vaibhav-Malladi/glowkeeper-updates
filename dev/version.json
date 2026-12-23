@@ -1,8 +1,8 @@
 {
-  "build": 25,
-  "version": "1.6.25",
-  "url": "../glowkeeper-25.zip",
+  "build": 26,
+  "version": "1.6.26",
+  "url": "../glowkeeper-26.zip",
   "minNative": 8,
-  "notes": "Store switch, pink Premium, plugin check",
-  "checksum": "c3e7eb1adbdfe22378fbf7f6b7867a594a84a26606bf35fadfca37ce488e1341"
+  "notes": "Purchase plugin under either name",
+  "checksum": "f89fe32a00434fd6a384922fb174280306ed68f6715b7366a1ed6d1ec896dc14"
 }
