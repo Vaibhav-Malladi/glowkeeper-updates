@@ -1,4 +1,5 @@
-# Keeps the iPhone/web version (play/) in step with every live update.
+# Keeps the iPhone/web version (play/) in step with every live release, and the team's test copy (dev/play/) with
+# every test build.
 # Each push: take the zip named in version.json, unpack it into play/, add the
 # home-screen tags, and publish the whole site to GitHub Pages.
 name: Publish site
@@ -49,6 +50,17 @@ jobs:
           open(p, 'w', encoding='utf-8').write(s)
           print('play/ built from', open('version.json').read())
           PY
+
+      - name: Build dev/play/ from the latest test build (the team's browser copy)
+        run: |
+          if [ -f dev/version.json ]; then
+            ZIP=$(python3 -c "import json, os; print(os.path.normpath(os.path.join('dev', json.load(open('dev/version.json'))['url'])))")
+            mkdir -p _site/dev/play
+            unzip -o -q "$ZIP" -d _site/dev/play
+            cp play/icon-*.png play/manifest.webmanifest _site/dev/play/ 2>/dev/null || true
+            python3 -c "p='_site/dev/play/index.html'; s=open(p,encoding='utf-8').read(); s=s.replace('<title>Glowkeeper</title>','<title>Glowkeeper (test)</title>',1); open(p,'w',encoding='utf-8').write(s)"
+            echo "dev/play/ built from $(cat dev/version.json)"
+          fi
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
