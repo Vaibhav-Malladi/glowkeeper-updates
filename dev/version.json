@@ -1,8 +1,8 @@
 {
-  "build": 22,
-  "version": "1.6.22",
-  "url": "../glowkeeper-22.zip",
+  "build": 23,
+  "version": "1.6.23",
+  "url": "../glowkeeper-23.zip",
   "minNative": 8,
-  "notes": "Menus, buttons, price fix, two channels",
-  "checksum": "bc50e90147b13659bf2f4d52d51e115d2929ce0d15478ecd8d6511d94f72b5b5"
+  "notes": "New menus and buttons, store price fix, team update channels",
+  "checksum": "115ace2ba08fedc3ed1a8deb520a51f0a7b14ebb3e4fb26e6b34da5a23e5cad8"
 }

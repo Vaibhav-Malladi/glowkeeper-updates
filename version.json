@@ -1,8 +1,8 @@
 {
-  "build": 20,
-  "version": "1.6.20",
-  "url": "glowkeeper-20.zip",
+  "build": 23,
+  "version": "1.6.23",
+  "url": "glowkeeper-23.zip",
   "minNative": 8,
-  "notes": "Small surprises hidden in the night. Removed the figure.",
-  "checksum": "c8c00c10a50dfc72906fdcd786e6a89d8756cfb6c60d4e1347833544f965b27c"
+  "notes": "New menus and buttons, store price fix, team update channels",
+  "checksum": "115ace2ba08fedc3ed1a8deb520a51f0a7b14ebb3e4fb26e6b34da5a23e5cad8"
 }
