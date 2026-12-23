@@ -1,8 +1,8 @@
 {
-  "build": 23,
-  "version": "1.6.23",
-  "url": "../glowkeeper-23.zip",
+  "build": 24,
+  "version": "1.6.24",
+  "url": "../glowkeeper-24.zip",
   "minNative": 8,
-  "notes": "New menus and buttons, store price fix, team update channels",
-  "checksum": "115ace2ba08fedc3ed1a8deb520a51f0a7b14ebb3e4fb26e6b34da5a23e5cad8"
+  "notes": "Store prices one request at a time, balance step 4",
+  "checksum": "30fef2d50c75cd8ff4f39ea514a1a3529a30c3a624a72c4aacfa137439a9f60f"
 }
