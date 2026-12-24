@@ -1,8 +1,8 @@
 {
-  "build": 26,
-  "version": "1.6.26",
-  "url": "../glowkeeper-26.zip",
+  "build": 27,
+  "version": "1.6.27",
+  "url": "../glowkeeper-27.zip",
   "minNative": 8,
-  "notes": "Purchase plugin under either name",
-  "checksum": "f89fe32a00434fd6a384922fb174280306ed68f6715b7366a1ed6d1ec896dc14"
+  "notes": "Store prices through RevenueCat",
+  "checksum": "a70ed93c03ba8fe7ae901428ccd3cfb42064563adea0b6e81dd0edadb38863c3"
 }
