@@ -1,8 +1,8 @@
 {
-  "build": 28,
-  "version": "1.6.28",
-  "url": "../glowkeeper-28.zip",
+  "build": 29,
+  "version": "1.6.29",
+  "url": "../glowkeeper-29.zip",
   "minNative": 8,
-  "notes": "Centred titles, gear info icon, moonstone shortfall popup, gold prices",
-  "checksum": "87f1d234b573eb7c76559a3d13a87f759eaf85be6f5a8daee9568fb66cfe1212"
+  "notes": "Land wardrobe sets, more Premium perks, moonstones in the Store, run log copy fix",
+  "checksum": "d127a4c4028cfb1f4f1165df755e5650f597fa8379a55fcd4b8dff4b248ffcaf"
 }
