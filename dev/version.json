@@ -1,8 +1,8 @@
 {
-  "build": 29,
-  "version": "1.6.29",
-  "url": "../glowkeeper-29.zip",
+  "build": 30,
+  "version": "1.6.30",
+  "url": "../glowkeeper-30.zip",
   "minNative": 8,
-  "notes": "Land wardrobe sets, more Premium perks, moonstones in the Store, run log copy fix",
-  "checksum": "d127a4c4028cfb1f4f1165df755e5650f597fa8379a55fcd4b8dff4b248ffcaf"
+  "notes": "Balance pass: gentler opening, capped late healing, quieter longer trials",
+  "checksum": "6a7d936674206e536e11b36499799eede88de130caccc9ecb0993019a49190ad"
 }
