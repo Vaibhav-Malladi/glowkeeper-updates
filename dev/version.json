@@ -1,8 +1,8 @@
 {
-  "build": 27,
-  "version": "1.6.27",
-  "url": "../glowkeeper-27.zip",
+  "build": 28,
+  "version": "1.6.28",
+  "url": "../glowkeeper-28.zip",
   "minNative": 8,
-  "notes": "Store prices through RevenueCat",
-  "checksum": "a70ed93c03ba8fe7ae901428ccd3cfb42064563adea0b6e81dd0edadb38863c3"
+  "notes": "Centred titles, gear info icon, moonstone shortfall popup, gold prices",
+  "checksum": "87f1d234b573eb7c76559a3d13a87f759eaf85be6f5a8daee9568fb66cfe1212"
 }
