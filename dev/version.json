@@ -1,8 +1,8 @@
 {
-  "build": 30,
-  "version": "1.6.30",
-  "url": "../glowkeeper-30.zip",
+  "build": 31,
+  "version": "1.6.31",
+  "url": "../glowkeeper-31.zip",
   "minNative": 8,
-  "notes": "Balance pass: gentler opening, capped late healing, quieter longer trials",
-  "checksum": "6a7d936674206e536e11b36499799eede88de130caccc9ecb0993019a49190ad"
+  "notes": "Shorter boss and champion fights, softer push before 13:00, cooler phones, run logs send themselves",
+  "checksum": "aa86e145c71fba8d4abe49fe049dd97a17b12350390f4846c9eb130058336169"
 }
