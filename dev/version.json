@@ -1,13 +1,13 @@
 {
-  "build": 33,
-  "version": "1.6.33",
-  "url": "../glowkeeper-33.zip",
+  "build": 34,
+  "version": "1.6.34",
+  "url": "../glowkeeper-34.zip",
   "minNative": 8,
-  "notes": "Revives you can see, a fair chase for the thief and goblin, new reminders",
-  "checksum": "a9722290a7c0c4e2fee0167aa8326f832d9cc1c662186b62b9b53587b3d05c4f",
+  "notes": "30-minute nights pay half the coins",
+  "checksum": "d30b3e9ab8b3801bce35715b36b25b49be7943ca8eff7942c797c1811b1ad303",
   "signed": {
-    "url": "../glowkeeper-33-signed.zip",
-    "checksum": "2a8dbe7c41756ebe3c8411af37c0608b773f0b654900ea34bbb5c5d70d0d76958d6ebe81f293cfb2b612e8ad6dda650ebdda90a9d123dbf2adcc00e102a27020b9fc909a195d71f63c4d769866818663b690f3a85e3f1294cb9760de57a22465e44698bec588a30b4b9ef2fdfac4510285b3a2e7dd1563338f2fbf802a835e637eb793a551eb269845691803eca200d59da3c489874b1f4f9bead15831d669e2b68bdfc8b5eaac0e38c7c7e21a91d03ba9bbe9e93a8fdc0a43d938433bd5b3728eff0570da22183f4c61c38a97001b48d004c19198d36be8bc48f45c5c5e988239a6052dc7e472b3d57a46228247459efe56742b3ee5237c8859f634e9d544df",
-    "sessionKey": "4j4xnO/rnOB2mGnswxRhXg==:TUR99iNYoX8CcvMKG7UXyzBb5W+B04zmjuvyOBcZjxhSCQsnEvRufhq+9GNaQ5BtQJQDg1dirxEFzhfnFAXXuoU7S9jSmOV011SDEcp2b7wWqJ4P5s8QBVSi1z5DKirhalZ7dff8gIJHy0jov1+kQRi4OhoHtYjmJ0euY+OKIH88kzIFuq7SCFNcig+nZ5z/YuUqr/ebbAdMr2YzhIbjP908QCaeofisLeZO4HX1Xx9hV6By3SXmfRFo6oNM1GICcXfXeBxgZ7OL+B24jFqGoRXkgIEbD+jaJwk6edbj10ipHeB+e79Xpj0/47VPzW0/cGjFfN8JzEoWSOrshVu05g=="
+    "url": "../glowkeeper-34-signed.zip",
+    "checksum": "356a1af4b044983f84fa4b9fe6bb03ecb8f7f7c2a656f0da2efbbcc013f3f8e1b90ab09dc442bae4c5949ca20e2ef930f899750c7f02d0b81f8f091b0287c5180a04c40cb483d54792301eece4b303792cee8428420cd02442b55531b7058cf62df4535ada24de979f277e3b059acdfe1f91fbecb226fb1c90f3f1195a609e4199fa63c40b022c17c2b765439be5711b2d67f4a25d35d49fcfe9a7129ee32a7274594eea0dce276a2adc3c874792d7c2a82d564fe43e75c928f46ff55f3ec5078bf1022982b614bac3cd4d1703cece67f6f9434122f498fb346bafefdbd22887762140a01829abd35707ee2355e0eedfba7456b4893c68529bf9bc69ff0bc803",
+    "sessionKey": "oItLUbkuBtlNkeRjOwDHJQ==:hGQ1IttF/eyps38cpD5JYxn9rFbxA55j08v9iIxFDXWGMcUC30+YVAF+3nejuXG0SvHxUS7MnR0GFNDWnxjawUvlRKSSsTGPuI02eSyXK/NU68obAPxyju/i/PEqG19599KsXfaI6aESl+diACu6hSvorArRQRZWQ8eA/oK7fFxSBB0xcq4jl8CgzA/5pjL2i0tObtcuBWk2nqAPSB7SGbjL6AbxkSIaHE9dQHSrMqCiDnpjgRYRzSDgXkreOMObK+Mrltx+Yn1CCgldczQzxA+4nJVBQOPOOk4F3cjN5MccZSjqr6HHnMWQR2wnXkmQqpoKsSXTviRRD2ze8iEY1Q=="
   }
 }
