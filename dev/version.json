@@ -1,13 +1,13 @@
 {
-  "build": 32,
-  "version": "1.6.32",
-  "url": "../glowkeeper-32.zip",
+  "build": 33,
+  "version": "1.6.33",
+  "url": "../glowkeeper-33.zip",
   "minNative": 8,
-  "notes": "Signed updates for the next app build, store and daily-reward fixes",
-  "checksum": "df6ae399365e1f11d79580aa077d20881b17ac49cb5867ffdfc7a473b55ddb47",
+  "notes": "Revives you can see, a fair chase for the thief and goblin, new reminders",
+  "checksum": "a9722290a7c0c4e2fee0167aa8326f832d9cc1c662186b62b9b53587b3d05c4f",
   "signed": {
-    "url": "../glowkeeper-32-signed.zip",
-    "checksum": "7179638869319bb88845a98c036ddf758ca1abdd6a316ba9dd7be4a77abd2bc75435f333280d958650352fb127ce499021bee950332d16cd2c5688777762459f8884b8cad55e083e12f461039b872265bd7436d8b6b5eb9e9550cd1558f6c0882ea9cc020826a6155d91cbaee4802bc40f04da4dfb009e25220f34522213a330ed14d1f11e6f3626ebcc4f1928a12b3a1bd5b1cdd898f50f2e0c23e63dd51fbdbfadf63dafeda87c5672293918980ffa5b2a0458bbacf32e654ab99e36f43b93b54a940905dcd8aa720f689e510d3843cb3da6b198d47316dad6ab756e1c7cccb48672fffaf8d70d0172a255085517dfe583bf44eb2baa778561f5ba4eb1baf6",
-    "sessionKey": "tYEIFVu+DOHlDAhH4fmvrw==:MgcRmKINmI8hlbkkh2LodxLhwtEwogJXPGv4tdlFSkHYCQj9Js7DvUVJHgX36OAA2JEwhVphIdv6rbKg/0f4aDAAENFYuc8+CnQ0rM7p/SVDn2d0jNd3I/VHQor2kw0Fs3emRmP29stseMdT0ZjfGKB6ZphyzNQqmOymY3CrD5Ahv07WDb4SwbKISGV6Uu7ndCr9H84fz3NmV3WlRTyas3kcdmSCNIGL95fZxpz7BfwsrYYEuZv4IuLYYePviDIpb8LLfHSapwiwk6TxLWuOtMoJ+vc1NYxBJMiki1aRxsh8gb7F71iGm//doD8Dvy4cbKXpMnzPAgIBnoiv45ssVA=="
+    "url": "../glowkeeper-33-signed.zip",
+    "checksum": "2a8dbe7c41756ebe3c8411af37c0608b773f0b654900ea34bbb5c5d70d0d76958d6ebe81f293cfb2b612e8ad6dda650ebdda90a9d123dbf2adcc00e102a27020b9fc909a195d71f63c4d769866818663b690f3a85e3f1294cb9760de57a22465e44698bec588a30b4b9ef2fdfac4510285b3a2e7dd1563338f2fbf802a835e637eb793a551eb269845691803eca200d59da3c489874b1f4f9bead15831d669e2b68bdfc8b5eaac0e38c7c7e21a91d03ba9bbe9e93a8fdc0a43d938433bd5b3728eff0570da22183f4c61c38a97001b48d004c19198d36be8bc48f45c5c5e988239a6052dc7e472b3d57a46228247459efe56742b3ee5237c8859f634e9d544df",
+    "sessionKey": "4j4xnO/rnOB2mGnswxRhXg==:TUR99iNYoX8CcvMKG7UXyzBb5W+B04zmjuvyOBcZjxhSCQsnEvRufhq+9GNaQ5BtQJQDg1dirxEFzhfnFAXXuoU7S9jSmOV011SDEcp2b7wWqJ4P5s8QBVSi1z5DKirhalZ7dff8gIJHy0jov1+kQRi4OhoHtYjmJ0euY+OKIH88kzIFuq7SCFNcig+nZ5z/YuUqr/ebbAdMr2YzhIbjP908QCaeofisLeZO4HX1Xx9hV6By3SXmfRFo6oNM1GICcXfXeBxgZ7OL+B24jFqGoRXkgIEbD+jaJwk6edbj10ipHeB+e79Xpj0/47VPzW0/cGjFfN8JzEoWSOrshVu05g=="
   }
 }
